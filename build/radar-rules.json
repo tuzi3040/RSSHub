@@ -3242,6 +3242,29 @@
       }
     ]
   },
+  "stackoverflow.blog": {
+    "_name": "Stack Overflow Blog",
+    ".": [
+      {
+        "title": "Blog",
+        "docs": "https://docs.rsshub.app/routes/stackoverflow",
+        "source": [
+          "/",
+          "/feed"
+        ],
+        "target": "/stackoverflow/"
+      },
+      {
+        "title": "The Overflow Newsletter",
+        "docs": "https://docs.rsshub.app/routes/stackoverflow",
+        "source": [
+          "/newsletter/",
+          "/newsletter/:slug"
+        ],
+        "target": "/stackoverflow/newsletter"
+      }
+    ]
+  },
   "tqyb.com.cn": {
     "_name": "广东天气",
     "www": [
@@ -4707,6 +4730,35 @@
       }
     ]
   },
+  "opensourceforu.com": {
+    "_name": "Open Source For You",
+    "www": [
+      {
+        "title": "Articles",
+        "docs": "https://docs.rsshub.app/routes/opensourceforu",
+        "source": [
+          "/"
+        ],
+        "target": "/opensourceforu/:category?"
+      },
+      {
+        "title": "Articles",
+        "docs": "https://docs.rsshub.app/routes/opensourceforu",
+        "source": [
+          "/category/:category"
+        ],
+        "target": "/opensourceforu/:category"
+      },
+      {
+        "title": "Articles",
+        "docs": "https://docs.rsshub.app/routes/opensourceforu",
+        "source": [
+          "/category/:parent/:category"
+        ],
+        "target": "/opensourceforu/:category"
+      }
+    ]
+  },
   "openwrt.org": {
     "_name": "OpenWrt",
     ".": [
@@ -4812,6 +4864,27 @@
           "/newswire"
         ],
         "target": "/rockstargames/newswire"
+      }
+    ]
+  },
+  "ruralindiaonline.org": {
+    "_name": "People's Archive of Rural India",
+    ".": [
+      {
+        "title": "Articles",
+        "docs": "https://docs.rsshub.app/routes/ruralindiaonline",
+        "source": [
+          "/articles"
+        ],
+        "target": "/ruralindiaonline/articles"
+      },
+      {
+        "title": "Library",
+        "docs": "https://docs.rsshub.app/routes/ruralindiaonline",
+        "source": [
+          "/library"
+        ],
+        "target": "/ruralindiaonline/library/latest"
       }
     ]
   },
@@ -6656,6 +6729,27 @@
           "/:language/:username"
         ],
         "target": "/myfans/user/:username"
+      }
+    ]
+  },
+  "nanshanmuseum.com": {
+    "_name": "Nanshan Museum",
+    "www": [
+      {
+        "title": "News",
+        "docs": "https://docs.rsshub.app/routes/nanshanmuseum",
+        "source": [
+          "/consultIndex"
+        ],
+        "target": "/nanshanmuseum/consultIndex/news"
+      },
+      {
+        "title": "Exhibitions",
+        "docs": "https://docs.rsshub.app/routes/nanshanmuseum",
+        "source": [
+          "/exhibition/topicList"
+        ],
+        "target": "/nanshanmuseum/exhibition/topicList/topic"
       }
     ]
   },
@@ -11577,6 +11671,21 @@
           "/group/:type"
         ],
         "target": "/aliyun/developer/group/:type"
+      }
+    ]
+  },
+  "allenai.org": {
+    "_name": "Ai2",
+    ".": [
+      {
+        "title": "Blog",
+        "docs": "https://docs.rsshub.app/routes/allenai",
+        "source": [
+          "/research",
+          "/blog",
+          "/rss.xml"
+        ],
+        "target": "/allenai/blog"
       }
     ]
   },
@@ -21629,6 +21738,35 @@
       }
     ]
   },
+  "electronicsforu.com": {
+    "_name": "Electronics For You",
+    "www": [
+      {
+        "title": "Articles",
+        "docs": "https://docs.rsshub.app/routes/electronicsforu",
+        "source": [
+          "/"
+        ],
+        "target": "/electronicsforu/"
+      },
+      {
+        "title": "Articles",
+        "docs": "https://docs.rsshub.app/routes/electronicsforu",
+        "source": [
+          "/category/:category"
+        ],
+        "target": "/electronicsforu/:category"
+      },
+      {
+        "title": "Articles",
+        "docs": "https://docs.rsshub.app/routes/electronicsforu",
+        "source": [
+          "/category/:parent/:category"
+        ],
+        "target": "/electronicsforu/:category"
+      }
+    ]
+  },
   "elevenlabs.io": {
     "_name": "ElevenLabs",
     ".": [
@@ -25151,6 +25289,19 @@
           "/djhd/djhd.htm"
         ],
         "target": "/hbut/scs/djhd"
+      }
+    ]
+  },
+  "hckrnews.com": {
+    "_name": "hckr news",
+    ".": [
+      {
+        "title": "Top Stories",
+        "docs": "https://docs.rsshub.app/routes/hckrnews",
+        "source": [
+          "/"
+        ],
+        "target": "/hckrnews/"
       }
     ]
   },
@@ -32202,6 +32353,21 @@
       }
     ]
   },
+  "liquid.ai": {
+    "_name": "Liquid AI",
+    "www": [
+      {
+        "title": "Blog",
+        "docs": "https://docs.rsshub.app/routes/liquidai",
+        "source": [
+          "/blog",
+          "/news",
+          "/engineering"
+        ],
+        "target": "/liquidai/blog"
+      }
+    ]
+  },
   "liquipedia.net": {
     "_name": "Liquipedia",
     ".": [
@@ -32255,6 +32421,20 @@
           "/:region*"
         ],
         "target": "/liveuamap/:region"
+      }
+    ]
+  },
+  "lmsys.org": {
+    "_name": "LMSYS Org",
+    ".": [
+      {
+        "title": "Blog",
+        "docs": "https://docs.rsshub.app/routes/lmsys",
+        "source": [
+          "/blog",
+          "/blog"
+        ],
+        "target": "/lmsys/blog"
       }
     ]
   },
@@ -46778,6 +46958,14 @@
     "_name": "TechCrunch",
     ".": [
       {
+        "title": "Homepage Sections",
+        "docs": "https://docs.rsshub.app/routes/techcrunch",
+        "source": [
+          "/"
+        ],
+        "target": "/techcrunch/home/top-headlines"
+      },
+      {
         "title": "News",
         "docs": "https://docs.rsshub.app/routes/techcrunch",
         "source": [
@@ -48658,6 +48846,20 @@
           "/topic/:topic"
         ],
         "target": "/thehindu/topic/:topic"
+      }
+    ]
+  },
+  "thelastboringslide.com": {
+    "_name": "The Last Boring Slide",
+    ".": [
+      {
+        "title": "Challenge Showcase",
+        "docs": "https://docs.rsshub.app/routes/thelastboringslide",
+        "source": [
+          "/challenge",
+          "/showcase/:slug"
+        ],
+        "target": "/thelastboringslide/challenge"
       }
     ]
   },

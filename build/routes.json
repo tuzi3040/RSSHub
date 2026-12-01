@@ -12022,6 +12022,81 @@
     "url": "snowpeak.com",
     "lang": "en"
   },
+  "stackoverflow": {
+    "routes": {
+      "/": {
+        "path": "/",
+        "name": "Blog",
+        "url": "stackoverflow.blog",
+        "example": "/stackoverflow",
+        "categories": [
+          "programming"
+        ],
+        "view": 0,
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "description": "Full-text version of the official blog feed (<https://stackoverflow.blog/feed>), which only carries summaries. Includes the same posts, with podcast and video embeds. Fetches 20 posts by default; use the `limit` parameter for more.",
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "stackoverflow.blog/",
+              "stackoverflow.blog/feed"
+            ],
+            "target": "/"
+          }
+        ],
+        "location": "index.tsx",
+        "module": "() => import('@/routes/stackoverflow/index.tsx')"
+      },
+      "/newsletter": {
+        "path": "/newsletter",
+        "name": "The Overflow Newsletter",
+        "url": "stackoverflow.blog/newsletter/",
+        "example": "/stackoverflow/newsletter",
+        "categories": [
+          "programming"
+        ],
+        "view": 0,
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "description": "Full issues of The Overflow, the weekly Stack Overflow newsletter: the editorial intro, stories from the blog, interesting questions and links from around the web.",
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "stackoverflow.blog/newsletter/",
+              "stackoverflow.blog/newsletter/:slug"
+            ],
+            "target": "/newsletter"
+          }
+        ],
+        "location": "newsletter.tsx",
+        "module": "() => import('@/routes/stackoverflow/newsletter.tsx')"
+      }
+    },
+    "apiRoutes": {},
+    "name": "Stack Overflow Blog",
+    "url": "stackoverflow.blog",
+    "lang": "en",
+    "description": "Essays, opinions, podcasts and the weekly newsletter from Stack Overflow."
+  },
   "tqyb": {
     "routes": {
       "/sncsyjxh": {
@@ -18023,6 +18098,62 @@
     "url": "openalex.org",
     "lang": "en"
   },
+  "opensourceforu": {
+    "routes": {
+      "/:category?": {
+        "path": "/:category?",
+        "name": "Articles",
+        "url": "www.opensourceforu.com",
+        "example": "/opensourceforu/news",
+        "parameters": {
+          "category": "Category slug, the last part of a category page URL, e.g. `news` for `/category/types-of-content/news/`. All articles by default."
+        },
+        "description": "Full-text articles from the site's WordPress API, 20 items by default.\n\nCommon category slugs:\n\n| News | Developers | For U & Me | Admin | How-Tos | Basics | Expert Users | Interviews | Reviews | Headlines |\n| ---- | ---------- | ---------- | ----- | ------- | ------ | ------------ | ---------- | ------- | --------- |\n| news | developers | everyone   | admin | how-tos | basics | power-users  | interviews | reviews | headlines |",
+        "categories": [
+          "programming"
+        ],
+        "view": 0,
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.opensourceforu.com/"
+            ],
+            "target": ""
+          },
+          {
+            "source": [
+              "www.opensourceforu.com/category/:category"
+            ],
+            "target": "/:category"
+          },
+          {
+            "source": [
+              "www.opensourceforu.com/category/:parent/:category"
+            ],
+            "target": "/:category"
+          }
+        ],
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "location": "index.tsx",
+        "module": "() => import('@/routes/opensourceforu/index.tsx')"
+      }
+    },
+    "apiRoutes": {},
+    "name": "Open Source For You",
+    "url": "www.opensourceforu.com",
+    "lang": "en",
+    "description": "Open Source For You (OSFY) is an Indian magazine and website covering open source news, tutorials and insights for developers, admins and IT leaders."
+  },
   "openwrt": {
     "routes": {
       "/releases/:brand/:model": {
@@ -18626,6 +18757,95 @@
     "name": "每日赛车",
     "url": "www.romielf.com",
     "lang": "zh-CN"
+  },
+  "ruralindiaonline": {
+    "routes": {
+      "/articles": {
+        "path": "/articles",
+        "name": "Articles",
+        "url": "ruralindiaonline.org/articles",
+        "example": "/ruralindiaonline/articles",
+        "description": "The latest English stories from PARI, with the full article text, photographs with captions and embedded videos.",
+        "categories": [
+          "new-media"
+        ],
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "ruralindiaonline.org/articles"
+            ],
+            "target": "/articles"
+          }
+        ],
+        "view": 0,
+        "location": "articles.ts",
+        "module": "() => import('@/routes/ruralindiaonline/articles.ts')"
+      },
+      "/library/:section?": {
+        "path": "/library/:section?",
+        "name": "Library",
+        "url": "ruralindiaonline.org/library",
+        "example": "/ruralindiaonline/library/latest",
+        "parameters": {
+          "section": {
+            "description": "Section of the library home page",
+            "default": "latest",
+            "options": [
+              {
+                "value": "latest",
+                "label": "New to the Library"
+              },
+              {
+                "value": "featured",
+                "label": "Featured"
+              }
+            ]
+          }
+        },
+        "description": "Reports from the PARI Library home page: `latest` is the 'New to the Library' shelf and `featured` is the curated 'Featured' collection. Each item includes the cover, the report's credits, PARI's summary and highlights, and the PDF as an enclosure.",
+        "categories": [
+          "new-media"
+        ],
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "ruralindiaonline.org/library"
+            ],
+            "target": "/library/latest"
+          }
+        ],
+        "view": 0,
+        "location": "library.ts",
+        "module": "() => import('@/routes/ruralindiaonline/library.ts')"
+      }
+    },
+    "apiRoutes": {},
+    "name": "People's Archive of Rural India",
+    "url": "ruralindiaonline.org",
+    "description": "PARI is a living journal and archive documenting the lives of everyday rural India through stories, photographs, videos and a free library of reports.",
+    "lang": "en"
   },
   "sctv": {
     "routes": {
@@ -24464,6 +24684,64 @@
     "name": "myfans",
     "url": "myfans.jp",
     "lang": "ja"
+  },
+  "nanshanmuseum": {
+    "routes": {
+      "/consultIndex/:type": {
+        "path": "/consultIndex/:type",
+        "categories": [
+          "travel"
+        ],
+        "example": "/nanshanmuseum/consultIndex/news",
+        "parameters": {
+          "type": "News type, supported values: news（南博动态）、notice（通知公告）、procurement（政采信息）、affairs（馆务公开）"
+        },
+        "name": "News",
+        "maintainers": [
+          "magazian"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.nanshanmuseum.com/consultIndex"
+            ],
+            "target": "/consultIndex/news"
+          }
+        ],
+        "location": "consult-index.ts",
+        "module": "() => import('@/routes/nanshanmuseum/consult-index.ts')"
+      },
+      "/exhibition/topicList/:type": {
+        "path": "/exhibition/topicList/:type",
+        "categories": [
+          "travel"
+        ],
+        "example": "/nanshanmuseum/exhibition/topicList/topic",
+        "parameters": {
+          "type": "Exhibition type, supported values: topic（专题展览）、permanent（常设展览）、virtual（虚拟展厅）"
+        },
+        "name": "Exhibitions",
+        "maintainers": [
+          "magazian"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.nanshanmuseum.com/exhibition/topicList"
+            ],
+            "target": "/exhibition/topicList/topic"
+          }
+        ],
+        "location": "topic-list.tsx",
+        "module": "() => import('@/routes/nanshanmuseum/topic-list.tsx')"
+      }
+    },
+    "apiRoutes": {},
+    "name": "Nanshan Museum",
+    "url": "www.nanshanmuseum.com",
+    "zh": {
+      "name": "南山博物馆"
+    }
   },
   "nicovideo": {
     "routes": {
@@ -34361,6 +34639,37 @@
       "other"
     ],
     "lang": "zh-CN"
+  },
+  "allenai": {
+    "routes": {
+      "/blog": {
+        "path": "/blog",
+        "name": "Blog",
+        "url": "allenai.org/research",
+        "example": "/allenai/blog",
+        "categories": [
+          "programming"
+        ],
+        "maintainers": [
+          "ljh12138164"
+        ],
+        "radar": [
+          {
+            "source": [
+              "allenai.org/research",
+              "allenai.org/blog",
+              "allenai.org/rss.xml"
+            ],
+            "target": "/blog"
+          }
+        ],
+        "location": "blog.ts",
+        "module": "() => import('@/routes/allenai/blog.ts')"
+      }
+    },
+    "apiRoutes": {},
+    "name": "Ai2",
+    "url": "allenai.org"
   },
   "allpoetry": {
     "routes": {
@@ -55141,7 +55450,7 @@
         "parameters": {
           "tag": "Tag, Weekly Issues by default"
         },
-        "description": "::: tip\nIf you subscribe to [Data Points](https://www.deeplearning.ai/the-batch/tag/data-points/)，where the URL is `https://www.deeplearning.ai/the-batch/tag/data-points/`, extract the part `https://www.deeplearning.ai/the-batch/tag` to the end, which is `data-points`, and use it as the parameter to fill in. Therefore, the route will be [`/deeplearning/the-batch/data-points`](https://rsshub.app/deeplearning/the-batch/data-points).\n\n:::\n\n| Tag                                                                    | ID                                                                   |\n| ---------------------------------------------------------------------- | -------------------------------------------------------------------- |\n| [Weekly Issues](https://www.deeplearning.ai/the-batch/)                | [*null*](https://rsshub.app/deeplearning/the-batch)                  |\n| [Andrew's Letters](https://www.deeplearning.ai/the-batch/tag/letters/) | [letters](https://rsshub.app/deeplearning/the-batch/letters)         |\n| [Data Points](https://www.deeplearning.ai/the-batch/tag/data-points/)  | [data-points](https://rsshub.app/deeplearning/the-batch/data-points) |\n| [ML Research](https://www.deeplearning.ai/the-batch/tag/research/)     | [research](https://rsshub.app/deeplearning/the-batch/research)       |\n| [Business](https://www.deeplearning.ai/the-batch/tag/business/)        | [business](https://rsshub.app/deeplearning/the-batch/business)       |\n| [Science](https://www.deeplearning.ai/the-batch/tag/science/)          | [science](https://rsshub.app/deeplearning/the-batch/science)         |\n| [AI & Society](https://www.deeplearning.ai/the-batch/tag/ai-society/)  | [ai-society](https://rsshub.app/deeplearning/the-batch/ai-society)   |\n| [Culture](https://www.deeplearning.ai/the-batch/tag/culture/)          | [culture](https://rsshub.app/deeplearning/the-batch/culture)         |\n| [Hardware](https://www.deeplearning.ai/the-batch/tag/hardware/)        | [hardware](https://rsshub.app/deeplearning/the-batch/hardware)       |\n| [AI Careers](https://www.deeplearning.ai/the-batch/tag/ai-careers/)    | [ai-careers](https://rsshub.app/deeplearning/the-batch/ai-careers)   |\n\n#### [Letters from Andrew Ng](https://www.deeplearning.ai/the-batch/tag/letters/)\n\n| Tag                                                                                     | ID                                                                                     |\n| --------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |\n| [All](https://www.deeplearning.ai/the-batch/tag/letters/)                               | [letters](https://rsshub.app/deeplearning/the-batch/letters)                           |\n| [Personal Insights](https://www.deeplearning.ai/the-batch/tag/personal-insights/)       | [personal-insights](https://rsshub.app/deeplearning/the-batch/personal-insights)       |\n| [Technical Insights](https://www.deeplearning.ai/the-batch/tag/technical-insights/)     | [technical-insights](https://rsshub.app/deeplearning/the-batch/technical-insights)     |\n| [Business Insights](https://www.deeplearning.ai/the-batch/tag/business-insights/)       | [business-insights](https://rsshub.app/deeplearning/the-batch/business-insights)       |\n| [Tech & Society](https://www.deeplearning.ai/the-batch/tag/tech-society/)               | [tech-society](https://rsshub.app/deeplearning/the-batch/tech-society)                 |\n| [DeepLearning.AI News](https://www.deeplearning.ai/the-batch/tag/deeplearning-ai-news/) | [deeplearning-ai-news](https://rsshub.app/deeplearning/the-batch/deeplearning-ai-news) |\n| [AI Careers](https://www.deeplearning.ai/the-batch/tag/ai-careers/)                     | [ai-careers](https://rsshub.app/deeplearning/the-batch/ai-careers)                     |\n| [Just For Fun](https://www.deeplearning.ai/the-batch/tag/just-for-fun/)                 | [just-for-fun](https://rsshub.app/deeplearning/the-batch/just-for-fun)                 |\n| [Learning & Education](https://www.deeplearning.ai/the-batch/tag/learning-education/)   | [learning-education](https://rsshub.app/deeplearning/the-batch/learning-education)     |",
+        "description": "::: tip\nIf you subscribe to [Data Points](https://www.deeplearning.ai/the-batch/tag/data-points/)，where the URL is `https://www.deeplearning.ai/the-batch/tag/data-points/`, extract the part `https://www.deeplearning.ai/the-batch/tag` to the end, which is `data-points`, and use it as the parameter to fill in. Therefore, the route will be [`/deeplearning/the-batch/data-points`](https://rsshub.app/deeplearning/the-batch/data-points).\n\n:::\n\n| Tag                                                                    | ID                                                                   |\n| ---------------------------------------------------------------------- | -------------------------------------------------------------------- |\n| [Weekly Issues](https://www.deeplearning.ai/the-batch/)                | [*null*](https://rsshub.app/deeplearning/the-batch)                  |\n| [Andrew's Letters](https://www.deeplearning.ai/the-batch/tag/letters/) | [letters](https://rsshub.app/deeplearning/the-batch/letters)         |\n| [Data Points](https://www.deeplearning.ai/the-batch/tag/data-points/)  | [data-points](https://rsshub.app/deeplearning/the-batch/data-points) |\n| [ML Research](https://www.deeplearning.ai/the-batch/tag/research/)     | [research](https://rsshub.app/deeplearning/the-batch/research)       |\n| [Business](https://www.deeplearning.ai/the-batch/tag/business/)        | [business](https://rsshub.app/deeplearning/the-batch/business)       |\n| [Science](https://www.deeplearning.ai/the-batch/tag/science/)          | [science](https://rsshub.app/deeplearning/the-batch/science)         |\n| [Culture](https://www.deeplearning.ai/the-batch/tag/culture/)          | [culture](https://rsshub.app/deeplearning/the-batch/culture)         |\n| [Hardware](https://www.deeplearning.ai/the-batch/tag/hardware/)        | [hardware](https://rsshub.app/deeplearning/the-batch/hardware)       |\n| [AI Careers](https://www.deeplearning.ai/the-batch/tag/ai-careers/)    | [ai-careers](https://rsshub.app/deeplearning/the-batch/ai-careers)   |\n\n#### [Letters from Andrew Ng](https://www.deeplearning.ai/the-batch/tag/letters/)\n\n| Tag                                                                                     | ID                                                                                     |\n| --------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |\n| [All](https://www.deeplearning.ai/the-batch/tag/letters/)                               | [letters](https://rsshub.app/deeplearning/the-batch/letters)                           |\n| [Personal Insights](https://www.deeplearning.ai/the-batch/tag/personal-insights/)       | [personal-insights](https://rsshub.app/deeplearning/the-batch/personal-insights)       |\n| [Technical Insights](https://www.deeplearning.ai/the-batch/tag/technical-insights/)     | [technical-insights](https://rsshub.app/deeplearning/the-batch/technical-insights)     |\n| [Business Insights](https://www.deeplearning.ai/the-batch/tag/business-insights/)       | [business-insights](https://rsshub.app/deeplearning/the-batch/business-insights)       |\n| [Tech & Society](https://www.deeplearning.ai/the-batch/tag/tech-society/)               | [tech-society](https://rsshub.app/deeplearning/the-batch/tech-society)                 |\n| [DeepLearning.AI News](https://www.deeplearning.ai/the-batch/tag/deeplearning-ai-news/) | [deeplearning-ai-news](https://rsshub.app/deeplearning/the-batch/deeplearning-ai-news) |\n| [AI Careers](https://www.deeplearning.ai/the-batch/tag/ai-careers/)                     | [ai-careers](https://rsshub.app/deeplearning/the-batch/ai-careers)                     |\n| [Just For Fun](https://www.deeplearning.ai/the-batch/tag/just-for-fun/)                 | [just-for-fun](https://rsshub.app/deeplearning/the-batch/just-for-fun)                 |\n| [Learning & Education](https://www.deeplearning.ai/the-batch/tag/learning-education/)   | [learning-education](https://rsshub.app/deeplearning/the-batch/learning-education)     |",
         "categories": [
           "programming"
         ],
@@ -59741,6 +60050,62 @@
     "name": "电子发烧友",
     "url": "www.elecfans.com",
     "lang": "zh-CN"
+  },
+  "electronicsforu": {
+    "routes": {
+      "/:category?": {
+        "path": "/:category?",
+        "name": "Articles",
+        "url": "www.electronicsforu.com",
+        "example": "/electronicsforu/news",
+        "parameters": {
+          "category": "Category slug, the last part of a category URL such as `news`, `new-products` or `electronics-projects`. Leave empty for the latest articles from all categories."
+        },
+        "description": "Full-text articles from Electronics For You, via the site's WordPress API.\n\nSome common categories:\n\n| Electronics News | New Products | Tech Zone | Engineering Projects | Technology        | Market Verticals | Jobs & Careers | Press Releases |\n| ---------------- | ------------ | --------- | -------------------- | ----------------- | ---------------- | -------------- | -------------- |\n| news             | new-products | tech-zone | electronics-projects | technology-trends | market-verticals | career         | press-releases |\n\nVideo posts include the embedded YouTube or Vimeo player. EFY++ premium articles only include the part shown to visitors who are not logged in, followed by a note linking to the full article.",
+        "categories": [
+          "new-media"
+        ],
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.electronicsforu.com/"
+            ],
+            "target": "/"
+          },
+          {
+            "source": [
+              "www.electronicsforu.com/category/:category"
+            ],
+            "target": "/:category"
+          },
+          {
+            "source": [
+              "www.electronicsforu.com/category/:parent/:category"
+            ],
+            "target": "/:category"
+          }
+        ],
+        "view": 0,
+        "location": "index.ts",
+        "module": "() => import('@/routes/electronicsforu/index.ts')"
+      }
+    },
+    "apiRoutes": {},
+    "name": "Electronics For You",
+    "url": "www.electronicsforu.com",
+    "lang": "en",
+    "description": "Electronics For You (EFY) is an Indian electronics magazine covering industry news, new products, technology explainers and DIY engineering projects."
   },
   "elevenlabs": {
     "routes": {
@@ -68681,6 +69046,75 @@
       "university"
     ],
     "lang": "zh-CN"
+  },
+  "hckrnews": {
+    "routes": {
+      "/:filter?": {
+        "path": "/:filter?",
+        "categories": [
+          "programming"
+        ],
+        "view": 0,
+        "example": "/hckrnews/20",
+        "parameters": {
+          "filter": {
+            "description": "One of the site’s own views, default to `20`",
+            "default": "20",
+            "options": [
+              {
+                "value": "10",
+                "label": "top 10"
+              },
+              {
+                "value": "20",
+                "label": "top 20"
+              },
+              {
+                "value": "half",
+                "label": "top 50%"
+              },
+              {
+                "value": "homepage",
+                "label": "homepage"
+              },
+              {
+                "value": "all",
+                "label": "all"
+              }
+            ]
+          }
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "hckrnews.com/"
+            ],
+            "target": "/"
+          }
+        ],
+        "name": "Top Stories",
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "url": "hckrnews.com/",
+        "description": "Hacker News stories from today and the latest complete day (UTC), as shown on hckrnews.com with the selected view applied.\n\n- `10` / `20`: the day's 10 or 20 highest-scoring stories. The site scales this down for a partial day, so today's list grows through the day\n- `half`: the top 50% of the day's stories by points\n- `homepage`: stories that reached the Hacker News front page\n- `all`: every story of the day\n\nEach item links to the story and carries its points, comment count and Hacker News discussion link. Ask HN and other text posts include the post body.",
+        "location": "index.ts",
+        "module": "() => import('@/routes/hckrnews/index.ts')"
+      }
+    },
+    "apiRoutes": {},
+    "name": "hckr news",
+    "url": "hckrnews.com",
+    "description": "An unofficial, alternative Hacker News interface that lists stories by the day they appeared, with top 10, top 20 and top 50% views.",
+    "lang": "en"
   },
   "hebeimuseum": {
     "routes": {
@@ -83862,6 +84296,43 @@
     "url": "linovelib.com",
     "lang": "zh-CN"
   },
+  "liquidai": {
+    "routes": {
+      "/blog": {
+        "path": "/blog",
+        "categories": [
+          "programming"
+        ],
+        "example": "/liquidai/blog",
+        "radar": [
+          {
+            "source": [
+              "www.liquid.ai/blog",
+              "www.liquid.ai/news",
+              "www.liquid.ai/engineering"
+            ],
+            "target": "/blog"
+          }
+        ],
+        "name": "Blog",
+        "description": "Full articles on model launches, engineering, and research.",
+        "zh": {
+          "name": "博客",
+          "description": "模型发布、工程实践与研究博客全文。"
+        },
+        "maintainers": [
+          "ljh12138164"
+        ],
+        "url": "www.liquid.ai/news",
+        "location": "blog.ts",
+        "module": "() => import('@/routes/liquidai/blog.ts')"
+      }
+    },
+    "apiRoutes": {},
+    "name": "Liquid AI",
+    "url": "liquid.ai",
+    "lang": "en"
+  },
   "liquipedia": {
     "routes": {
       "/counterstrike/matches/:team": {
@@ -84081,6 +84552,42 @@
     "apiRoutes": {},
     "name": "Live Universal Awareness Map",
     "url": "liveuamap.com",
+    "lang": "en"
+  },
+  "lmsys": {
+    "routes": {
+      "/blog": {
+        "path": "/blog",
+        "categories": [
+          "programming"
+        ],
+        "example": "/lmsys/blog",
+        "radar": [
+          {
+            "source": [
+              "lmsys.org/blog",
+              "www.lmsys.org/blog"
+            ],
+            "target": "/blog"
+          }
+        ],
+        "name": "Blog",
+        "description": "Full articles on open-source AI infrastructure, model serving, and inference optimization.",
+        "zh": {
+          "name": "博客",
+          "description": "开源 AI 基础设施、模型服务和推理优化博客全文。"
+        },
+        "maintainers": [
+          "ljh12138164"
+        ],
+        "url": "lmsys.org/blog",
+        "location": "blog.ts",
+        "module": "() => import('@/routes/lmsys/blog.ts')"
+      }
+    },
+    "apiRoutes": {},
+    "name": "LMSYS Org",
+    "url": "lmsys.org",
     "lang": "en"
   },
   "lntu": {
@@ -118874,6 +119381,61 @@
         "location": "category.ts",
         "module": "() => import('@/routes/techcrunch/category.ts')"
       },
+      "/home/:section?": {
+        "path": "/home/:section?",
+        "name": "Homepage Sections",
+        "url": "techcrunch.com/",
+        "example": "/techcrunch/home/most-popular",
+        "parameters": {
+          "section": {
+            "description": "Homepage section",
+            "default": "top-headlines",
+            "options": [
+              {
+                "value": "top-headlines",
+                "label": "Top Headlines"
+              },
+              {
+                "value": "most-popular",
+                "label": "Most Popular"
+              },
+              {
+                "value": "in-brief",
+                "label": "In Brief"
+              },
+              {
+                "value": "video",
+                "label": "Video"
+              }
+            ]
+          }
+        },
+        "categories": [
+          "new-media"
+        ],
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "techcrunch.com/"
+            ],
+            "target": "/home/top-headlines"
+          }
+        ],
+        "description": "Full-text feeds for the curated sections of the TechCrunch homepage. `top-headlines` is the lead story package at the top of the page, including the Top Headlines list. For the latest posts use `/techcrunch/news`, and for topic sections such as AI or Startups use `/techcrunch/category/:categoryId`.",
+        "location": "home.ts",
+        "module": "() => import('@/routes/techcrunch/home.ts')"
+      },
       "/news": {
         "path": "/news",
         "categories": [
@@ -121535,6 +122097,48 @@
     "apiRoutes": {},
     "name": "The Hindu",
     "url": "thehindu.com",
+    "lang": "en"
+  },
+  "thelastboringslide": {
+    "routes": {
+      "/challenge": {
+        "path": "/challenge",
+        "name": "Challenge Showcase",
+        "url": "thelastboringslide.com/challenge",
+        "example": "/thelastboringslide/challenge",
+        "description": "Entries from The Last Boring Slide Challenge leaderboard, in curated rank order. Each item includes the cover image, the full showcase write-up (highlights, technical breakdown and prompt) and links to the playable demo, the original site, the source code and the X thread.",
+        "categories": [
+          "design"
+        ],
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "thelastboringslide.com/challenge",
+              "thelastboringslide.com/showcase/:slug"
+            ],
+            "target": "/challenge"
+          }
+        ],
+        "view": 0,
+        "location": "challenge.ts",
+        "module": "() => import('@/routes/thelastboringslide/challenge.ts')"
+      }
+    },
+    "apiRoutes": {},
+    "name": "The Last Boring Slide",
+    "url": "thelastboringslide.com",
+    "description": "A curated showcase of interactive presentations, plot-twist UIs and pure-code films made for The Last Boring Slide Challenge.",
     "lang": "en"
   },
   "theverge": {
@@ -169797,36 +170401,6 @@
   },
   "zhihu": {
     "routes": {
-      "/hot/:category?": {
-        "path": "/hot/:category?",
-        "categories": [
-          "social-media"
-        ],
-        "example": "/zhihu/hot",
-        "view": 0,
-        "features": {
-          "requireConfig": [
-            {
-              "name": "ZHIHU_COOKIES",
-              "description": "",
-              "optional": true
-            }
-          ],
-          "requirePuppeteer": false,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "name": "热榜",
-        "maintainers": [
-          "nczitzk",
-          "pseudoyu",
-          "DIYgod"
-        ],
-        "location": "hot.ts",
-        "module": "() => import('@/routes/zhihu/hot.ts')"
-      },
       "/bookstore/newest": {
         "path": "/bookstore/newest",
         "categories": [
@@ -170274,6 +170848,37 @@
         "url": "daily.zhihu.com/*",
         "location": "daily-section.ts",
         "module": "() => import('@/routes/zhihu/daily-section.ts')"
+      },
+      "/hot/:category?": {
+        "path": "/hot/:category?",
+        "categories": [
+          "social-media"
+        ],
+        "example": "/zhihu/hot",
+        "view": 0,
+        "features": {
+          "requireConfig": [
+            {
+              "name": "ZHIHU_COOKIES",
+              "description": "A complete `d_c0` and `__zse_ck` cookie pair enables signed requests for the top 3 answers. Otherwise only question excerpts are returned.",
+              "optional": true
+            }
+          ],
+          "requirePuppeteer": false,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "热榜",
+        "maintainers": [
+          "nczitzk",
+          "pseudoyu",
+          "DIYgod"
+        ],
+        "description": "`ZHIHU_COOKIES` 同时包含 `d_c0` 和 `__zse_ck` 时，通过签名请求获取每题前 3 条默认排序的回答，不要求 `z_c0`，无需浏览器。未配置完整 Cookie 或回答请求失败时保留问题摘要。",
+        "location": "hot.ts",
+        "module": "() => import('@/routes/zhihu/hot.ts')"
       },
       "/posts/:usertype/:id": {
         "path": "/posts/:usertype/:id",
