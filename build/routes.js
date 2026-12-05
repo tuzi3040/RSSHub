@@ -40729,95 +40729,6 @@ export default {
     "url": "www.bjwxdxh.org.cn",
     "lang": "zh-CN"
   },
-  "bjx": {
-    "routes": {
-      "/fd/:type": {
-        "path": "/fd/:type",
-        "categories": [
-          "traditional-media"
-        ],
-        "example": "/bjx/fd/yw",
-        "parameters": {
-          "type": "文章分类，详见下表"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "name": "风电",
-        "maintainers": [
-          "hualiong"
-        ],
-        "description": "`:type` 类型可选如下\n\n| 要闻 | 政策 | 数据 | 市场 | 企业 | 招标 | 技术 | 报道 |\n| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |\n| yw   | zc   | sj   | sc   | mq   | zb   | js   | bd   |",
-        "location": "fd.ts",
-        "module": () => import('@/routes/bjx/fd.ts')
-      },
-      "/huanbao": {
-        "path": "/huanbao",
-        "categories": [
-          "traditional-media"
-        ],
-        "example": "/bjx/huanbao",
-        "parameters": {},
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "huanbao.bjx.com.cn/yw",
-              "huanbao.bjx.com.cn/"
-            ]
-          }
-        ],
-        "name": "环保要闻",
-        "maintainers": [
-          "zsimple"
-        ],
-        "url": "huanbao.bjx.com.cn/yw",
-        "location": "huanbao.ts",
-        "module": () => import('@/routes/bjx/huanbao.ts')
-      },
-      "/gf/:type": {
-        "path": "/gf/:type",
-        "categories": [
-          "traditional-media"
-        ],
-        "example": "/bjx/gf/sc",
-        "parameters": {
-          "type": "分类，北极星光伏最后的`type`字段"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "name": "光伏",
-        "maintainers": [
-          "Sxuet"
-        ],
-        "description": "`:type` 类型可选如下\n\n| 要闻 | 政策 | 市场行情 | 企业动态 | 独家观点 | 项目工程 | 招标采购 | 财经 | 国际行情 | 价格趋势 | 技术跟踪 |\n| ---- | ---- | -------- | -------- | -------- | -------- | -------- | ---- | -------- | -------- | -------- |\n| yw   | zc   | sc       | mq       | dj       | xm       | zb       | cj   | gj       | sj       | js       |",
-        "location": "types.ts",
-        "module": () => import('@/routes/bjx/types.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "北极星电力网",
-    "url": "www.bjx.com.cn",
-    "lang": "zh-CN"
-  },
   "blizzard": {
     "routes": {
       "/news-cn/:category?": {
@@ -61416,6 +61327,38 @@ export default {
   },
   "fanxinzhui": {
     "routes": {
+      "/episodelist/:id": {
+        "path": "/episodelist/:id",
+        "categories": [
+          "multimedia"
+        ],
+        "example": "/fanxinzhui/episodelist/2698",
+        "parameters": {
+          "id": "剧集 ID，可在剧集详情页 URL 中获取（例如 https://www.fanxinzhui.com/rr/2698 中的 2698）"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": true,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.fanxinzhui.com/rr/:id"
+            ],
+            "target": "/episodelist/:id"
+          }
+        ],
+        "name": "剧集更新列表",
+        "maintainers": [
+          "dq19871123"
+        ],
+        "location": "episodelist.tsx",
+        "module": () => import('@/routes/fanxinzhui/episodelist.tsx')
+      },
       "/": {
         "path": "/",
         "name": "最近更新",
@@ -69115,6 +69058,64 @@ export default {
     "url": "hckrnews.com",
     "description": "An unofficial, alternative Hacker News interface that lists stories by the day they appeared, with top 10, top 20 and top 50% views.",
     "lang": "en"
+  },
+  "hdmuseum": {
+    "routes": {
+      "/news/:type": {
+        "path": "/news/:type",
+        "categories": [
+          "travel"
+        ],
+        "example": "/hdmuseum/news/notice",
+        "parameters": {
+          "type": "News type, supported values: `notice` (场馆公告), `dynamic` (馆内动态), `finance` (预决算公开)."
+        },
+        "name": "News",
+        "maintainers": [
+          "magazian"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.hdmuseum.cn/about/news/:type"
+            ],
+            "target": "/news/:type"
+          }
+        ],
+        "location": "news.ts",
+        "module": () => import('@/routes/hdmuseum/news.ts')
+      },
+      "/exhibition/:type": {
+        "path": "/exhibition/:type",
+        "categories": [
+          "travel"
+        ],
+        "example": "/hdmuseum/exhibition/temporary",
+        "parameters": {
+          "type": "Exhibition type, supported values: `permanent` (常设展览), `temporary` (临时展览), `review` (特色展览), `online` (网上展厅)."
+        },
+        "name": "Exhibition",
+        "maintainers": [
+          "magazian"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.hdmuseum.cn/exhibition/:type"
+            ],
+            "target": "/exhibition/:type"
+          }
+        ],
+        "location": "exhibition.tsx",
+        "module": () => import('@/routes/hdmuseum/exhibition.tsx')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Handan Museum",
+    "url": "www.hdmuseum.cn",
+    "zh": {
+      "name": "邯郸市博物馆"
+    }
   },
   "hebeimuseum": {
     "routes": {
@@ -99059,6 +99060,37 @@ export default {
     "url": "oo-software.com",
     "lang": "en"
   },
+  "openclaw": {
+    "routes": {
+      "/releases": {
+        "path": "/releases",
+        "categories": [
+          "program-update"
+        ],
+        "example": "/openclaw/releases",
+        "url": "docs.openclaw.ai/releases",
+        "radar": [
+          {
+            "source": [
+              "docs.openclaw.ai/releases"
+            ],
+            "target": "/releases"
+          }
+        ],
+        "name": "Release Notes",
+        "maintainers": [
+          "xbot"
+        ],
+        "description": "Each entry includes the summary from the official release notes index and a link to the full notes.",
+        "location": "releases.ts",
+        "module": () => import('@/routes/openclaw/releases.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "OpenClaw",
+    "url": "docs.openclaw.ai",
+    "lang": "en"
+  },
   "openrice": {
     "routes": {
       "/:lang/hongkong/voting/top/:categoryKey": {
@@ -121347,6 +121379,40 @@ export default {
   },
   "tencent": {
     "routes": {
+      "/hunyuan/research/:lang?": {
+        "path": "/hunyuan/research/:lang?",
+        "name": "Hunyuan Research",
+        "zh": {
+          "name": "混元研究",
+          "description": "获取模型发布与研究文章全文，保留正文中的公式、表格、图片和音视频。默认中文，传入 `en` 切换英文。默认最多返回 20 篇，可通过通用参数 `limit` 请求最多 100 篇。",
+          "parameters": {
+            "lang": "语言：`zh`（默认）或 `en`。"
+          }
+        },
+        "description": "Full articles on model releases and research, including formulas, tables, images, audio, and videos. Defaults to Chinese; use `en` for English. Returns up to 20 articles by default; use the common `limit` parameter for up to 100 articles.",
+        "url": "hunyuan.tencent.com/research",
+        "example": "/tencent/hunyuan/research",
+        "parameters": {
+          "lang": "Language: `zh` (default) or `en`."
+        },
+        "categories": [
+          "programming"
+        ],
+        "maintainers": [
+          "ljh12138164"
+        ],
+        "radar": [
+          {
+            "source": [
+              "hunyuan.tencent.com/research",
+              "hunyuan.tencent.com/blog"
+            ],
+            "target": "/hunyuan/research"
+          }
+        ],
+        "location": "hunyuan-research.ts",
+        "module": () => import('@/routes/tencent/hunyuan-research.ts')
+      },
       "/pvp/newsindex/:type": {
         "path": "/pvp/newsindex/:type",
         "categories": [
@@ -127462,6 +127528,42 @@ export default {
     "apiRoutes": {},
     "name": "VICE",
     "url": "vice.com",
+    "lang": "en"
+  },
+  "videogameschronicle": {
+    "routes": {
+      "/latest": {
+        "path": "/latest",
+        "name": "Latest articles",
+        "example": "/videogameschronicle/latest",
+        "url": "www.videogameschronicle.com",
+        "categories": [
+          "game"
+        ],
+        "description": "Full articles from the official feed, including news, guides, reviews, and features.",
+        "zh": {
+          "name": "最新文章",
+          "description": "补全官方订阅中的游戏新闻、攻略、评测和专题正文。"
+        },
+        "maintainers": [
+          "ljh12138164"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.videogameschronicle.com/",
+              "www.videogameschronicle.com/feed/"
+            ],
+            "target": "/latest"
+          }
+        ],
+        "location": "latest.ts",
+        "module": () => import('@/routes/videogameschronicle/latest.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "VGC (Video Games Chronicle)",
+    "url": "videogameschronicle.com",
     "lang": "en"
   },
   "vimeo": {
@@ -141367,6 +141469,95 @@ export default {
     "apiRoutes": {},
     "name": "新京报",
     "url": "www.bjnews.com.cn",
+    "lang": "zh-CN"
+  },
+  "bjx": {
+    "routes": {
+      "/fd/:type": {
+        "path": "/fd/:type",
+        "categories": [
+          "traditional-media"
+        ],
+        "example": "/bjx/fd/yw",
+        "parameters": {
+          "type": "文章分类，详见下表"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "风电",
+        "maintainers": [
+          "hualiong"
+        ],
+        "description": "`:type` 类型可选如下\n\n| 要闻 | 政策 | 数据 | 市场 | 企业 | 招标 | 技术 | 报道 |\n| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |\n| yw   | zc   | sj   | sc   | mq   | zb   | js   | bd   |",
+        "location": "fd.ts",
+        "module": () => import('@/routes/bjx/fd.ts')
+      },
+      "/huanbao": {
+        "path": "/huanbao",
+        "categories": [
+          "traditional-media"
+        ],
+        "example": "/bjx/huanbao",
+        "parameters": {},
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "huanbao.bjx.com.cn/yw",
+              "huanbao.bjx.com.cn/"
+            ]
+          }
+        ],
+        "name": "环保要闻",
+        "maintainers": [
+          "zsimple"
+        ],
+        "url": "huanbao.bjx.com.cn/yw",
+        "location": "huanbao.ts",
+        "module": () => import('@/routes/bjx/huanbao.ts')
+      },
+      "/gf/:type": {
+        "path": "/gf/:type",
+        "categories": [
+          "traditional-media"
+        ],
+        "example": "/bjx/gf/sc",
+        "parameters": {
+          "type": "分类，北极星光伏最后的`type`字段"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "name": "光伏",
+        "maintainers": [
+          "Sxuet"
+        ],
+        "description": "`:type` 类型可选如下\n\n| 要闻 | 政策 | 市场行情 | 企业动态 | 独家观点 | 项目工程 | 招标采购 | 财经 | 国际行情 | 价格趋势 | 技术跟踪 |\n| ---- | ---- | -------- | -------- | -------- | -------- | -------- | ---- | -------- | -------- | -------- |\n| yw   | zc   | sc       | mq       | dj       | xm       | zb       | cj   | gj       | sj       | js       |",
+        "location": "types.ts",
+        "module": () => import('@/routes/bjx/types.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "北极星电力网",
+    "url": "www.bjx.com.cn",
     "lang": "zh-CN"
   },
   "bloomberg": {
