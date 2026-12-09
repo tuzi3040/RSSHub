@@ -338,6 +338,7 @@ export type RoutePath =
   | `/barronschina/:id?`
   | `/baselang/blog/:category?`
   | `/bast/:path{.+}?`
+  | `/battle-training/cups`
   | `/bbc/:site?/:channel?`
   | `/bbc/learningenglish/:channel?`
   | `/bbc/sport/:sport`
@@ -1575,6 +1576,7 @@ export type RoutePath =
   | `/gov/zj/zfcg/:code?`
   | `/govopendata/xinwenlianbo`
   | `/gq/news`
+  | `/gq/tw/:category/:subcategory?`
   | `/grainoil/:category/:id`
   | `/grand-challenge/challenges`
   | `/grand-challenge/user/:id`
