@@ -229,6 +229,10 @@
     "DIYgod",
     "DFobain"
   ],
+  "/foreverblog/feeds": [
+    "7Wate",
+    "a180285"
+  ],
   "/forwardfuture/daily": [
     "ovo-Tim"
   ],
@@ -494,6 +498,12 @@
   ],
   "/alistapart/:topic": [
     "Rjnishant530"
+  ],
+  "/amis-outlook/market-monitor": [
+    "TonyRL"
+  ],
+  "/amis-outlook/market-news-summary": [
+    "TonyRL"
   ],
   "/amz123/kx": [
     "defp"
@@ -839,9 +849,6 @@
   ],
   "/bangumi.online/": [
     "devinmugen"
-  ],
-  "/battle-training/cups": [
-    "Bfat-6z"
   ],
   "/bc3ts/post/list/:sort?": [
     "TonyRL"
@@ -4483,6 +4490,9 @@
   "/fda/cdrh/:titleOnly?": [
     "nczitzk"
   ],
+  "/feedtrade/weekly": [
+    "TonyRL"
+  ],
   "/ff14/zh/:type?": [
     "Kiotlin",
     "ZeroClad",
@@ -6290,6 +6300,9 @@
   ],
   "/naceweb/blog/:sort?": [
     "nczitzk"
+  ],
+  "/nahs/jcyj/:category?": [
+    "pseudoyu"
   ],
   "/namoc/zhanlan": [
     "magazian"
@@ -9735,6 +9748,12 @@
   "/zju/sis/:type": [
     "Alex222222222222"
   ],
+  "/zju/zjumaa/exhibition/:type": [
+    "magazian"
+  ],
+  "/zju/zjumaa/notice": [
+    "magazian"
+  ],
   "/zjut/design/:type": [
     "yikZero"
   ],
@@ -12709,9 +12728,6 @@
   "/zhihu/pin/hotlist": [
     "xyqfer"
   ],
-  "/zhihu/people/pins/:id": [
-    "xyqfer"
-  ],
   "/zhihu/xhu/people/answers/:hexId": [
     "JimenezLi"
   ],
@@ -12753,6 +12769,9 @@
     "nczitzk",
     "pseudoyu",
     "DIYgod"
+  ],
+  "/zhihu/people/pins/:id": [
+    "xyqfer"
   ],
   "/zhihu/posts/:usertype/:id": [
     "whtsky",
