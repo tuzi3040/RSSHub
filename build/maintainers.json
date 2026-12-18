@@ -212,6 +212,9 @@
   "/etherscan/transactions/:address": [
     "Pretty9"
   ],
+  "/europa/ercc/maps": [
+    "TonyRL"
+  ],
   "/evri/:tracking": [
     "HenryQW"
   ],
@@ -920,9 +923,6 @@
   "/jd/price/:id": [
     "nczitzk"
   ],
-  "/jiuyangongshe/community": [
-    "TonyRL"
-  ],
   "/jump/discount/:platform/:filter?/:countries?": [
     "zytomorrow"
   ],
@@ -1357,20 +1357,14 @@
     "bigfei",
     "pseudoyu"
   ],
-  "/jin10/category/:id": [
-    "laampui"
-  ],
-  "/jin10/:important?": [
-    "laampui"
-  ],
-  "/jin10/topic/:id": [
-    "miles170"
-  ],
   "/jingzhengu/news": [
     "TonyRL"
   ],
   "/jinritemai/docs/:dirId?": [
     "blade0910"
+  ],
+  "/jiuyangongshe/community": [
+    "TonyRL"
   ],
   "/kepu/live": [
     "nczitzk"
@@ -1685,6 +1679,9 @@
   "/tver/series/:id": [
     "yuikisaito"
   ],
+  "/unitree/news/:lang?": [
+    "chaster987"
+  ],
   "/vcb-s/category/:cate": [
     "cxfksword"
   ],
@@ -1980,16 +1977,6 @@
   ],
   "/kuaidi100/company": [
     "NeverBehave"
-  ],
-  "/landiannews/category/:slug": [
-    "cscnk52"
-  ],
-  "/landiannews/": [
-    "nczitzk",
-    "cscnk52"
-  ],
-  "/landiannews/tag/:slug": [
-    "cscnk52"
   ],
   "/mangadex/mdlist/:id/:lang?": [
     "chrisis58"
@@ -2661,19 +2648,6 @@
   ],
   "/anquanke/:category/:fulltext?": [
     "qwertyuiop6"
-  ],
-  "/anthropic/engineering": [
-    "TonyRL"
-  ],
-  "/anthropic/news": [
-    "etShaw-zh",
-    "goestav"
-  ],
-  "/anthropic/red": [
-    "shoeper"
-  ],
-  "/anthropic/research": [
-    "ttttmr"
   ],
   "/anytxt/release-notes": [
     "nczitzk"
@@ -5331,6 +5305,10 @@
     "zphw",
     "nczitzk"
   ],
+  "/idaily/today/:language?": [
+    "zphw",
+    "nczitzk"
+  ],
   "/idolmaster/news/:routeParams?": [
     "keocheung"
   ],
@@ -7149,6 +7127,9 @@
   ],
   "/pingwest/user/:uid/:type?/:option?": [
     "sanmmm"
+  ],
+  "/pitchfork/": [
+    "ashi-koki"
   ],
   "/pixelstech/feed/:topic?": [
     "nczitzk"
@@ -9959,6 +9940,19 @@
   "/amd/press-releases/:language?": [
     "ljh12138164"
   ],
+  "/anthropic/engineering": [
+    "TonyRL"
+  ],
+  "/anthropic/news": [
+    "etShaw-zh",
+    "goestav"
+  ],
+  "/anthropic/red": [
+    "shoeper"
+  ],
+  "/anthropic/research": [
+    "ttttmr"
+  ],
   "/apnews/sitemap/:route": [
     "zoenglinghou",
     "mjysci",
@@ -11640,6 +11634,15 @@
   "/jike/topic/text/:id": [
     "HenryQW"
   ],
+  "/jin10/topic/:id": [
+    "miles170"
+  ],
+  "/jin10/category/:id": [
+    "laampui"
+  ],
+  "/jin10/:important?": [
+    "laampui"
+  ],
   "/joshwcomeau/latest/:category?": [
     "Rjnishant530"
   ],
@@ -11710,6 +11713,16 @@
   ],
   "/kleinanzeigen/search/:routeParams": [
     "LunyaaDev"
+  ],
+  "/landiannews/category/:slug": [
+    "cscnk52"
+  ],
+  "/landiannews/": [
+    "nczitzk",
+    "cscnk52"
+  ],
+  "/landiannews/tag/:slug": [
+    "cscnk52"
   ],
   "/last.fm/top/:country?": [
     "hoilc"
