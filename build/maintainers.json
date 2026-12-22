@@ -429,6 +429,9 @@
   "/agefans/update": [
     "nczitzk"
   ],
+  "/agenceurope/bulletin/:lang?": [
+    "pseudoyu"
+  ],
   "/agirls/topic_list": [
     "TonyRL"
   ],
@@ -1349,6 +1352,9 @@
   ],
   "/bjp/apod": [
     "HenryQW"
+  ],
+  "/bjqtm/exhibition/:type": [
+    "magazian"
   ],
   "/bjsk/:path?": [
     "TonyRL"

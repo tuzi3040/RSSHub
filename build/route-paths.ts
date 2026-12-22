@@ -138,6 +138,7 @@ export type RoutePath =
   | `/afr/navigation/:path{.+}`
   | `/agefans/detail/:id`
   | `/agefans/update`
+  | `/agenceurope/bulletin/:lang?`
   | `/agirls/:category?`
   | `/agirls/topic_list`
   | `/agirls/topic/:topic`
@@ -429,6 +430,7 @@ export type RoutePath =
   | `/bjnews/cat/:cat`
   | `/bjnews/column/:column`
   | `/bjp/apod`
+  | `/bjqtm/exhibition/:type`
   | `/bjsk/:path?`
   | `/bjsk/keti/:id?`
   | `/bjtu/gs/:type?`
