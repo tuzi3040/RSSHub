@@ -291,7 +291,7 @@
   "/7mmtv/:language?/:category?/:type?": [
     "nczitzk"
   ],
-  "/80lv/articles/:category?": [
+  "/80.lv/articles/:category?": [
     "ljh12138164"
   ],
   "/8kcos/cat/:cat?": [
@@ -1090,6 +1090,9 @@
   ],
   "/bcg/search/:params?": [
     "DIYgod"
+  ],
+  "/beating/article": [
+    "grill-glitch"
   ],
   "/behance/:user/:type?": [
     "MisteryMonster"
@@ -2417,6 +2420,15 @@
   "/costar/press-releases/:filter{.+}?": [
     "nczitzk"
   ],
+  "/costco/cn/exhibition/:status?": [
+    "TonyRL"
+  ],
+  "/costco/cn/promotion/:status?": [
+    "TonyRL"
+  ],
+  "/costco/cn/story": [
+    "TonyRL"
+  ],
   "/counter-strike/news/:category?/:language?": [
     "nczitzk"
   ],
@@ -3278,6 +3290,9 @@
     "junfengP",
     "nczitzk"
   ],
+  "/e-gov/public-comment/:mode?/:routeParams?": [
+    "Misaka13514"
+  ],
   "/e-hentai/category/:category?/:needTorrents?/:needImages?": [
     "nczitzk"
   ],
@@ -4031,6 +4046,12 @@
   "/fx678/kx": [
     "occupy5",
     "dousha"
+  ],
+  "/fxbwg/zl/:type": [
+    "magazian"
+  ],
+  "/fxbwg/zx": [
+    "magazian"
   ],
   "/fxiaoke/crm/:type": [
     "akynazh"
@@ -4938,6 +4959,18 @@
   ],
   "/gov/sichuan/deyang/mztoday/:infoType?": [
     "zytomorrow"
+  ],
+  "/gov/spc/:channel/:category": [
+    "zhangsan-xyz"
+  ],
+  "/gov/spp/": [
+    "zhangsan-xyz"
+  ],
+  "/gov/spp/:category": [
+    "zhangsan-xyz"
+  ],
+  "/gov/spp/xwfbh": [
+    "zhangsan-xyz"
   ],
   "/gov/stats/:path{.+}?": [
     "bigfei",
@@ -7631,6 +7664,9 @@
   "/mohw/clarification": [
     "nczitzk"
   ],
+  "/moj/isa/news/:category?": [
+    "Misaka13514"
+  ],
   "/monotype/article": [
     "nczitzk"
   ],
@@ -8000,6 +8036,9 @@
     "hoilc",
     "pseudoyu"
   ],
+  "/nhk/bunken/kotoba": [
+    "jacksmith3888"
+  ],
   "/nhk/news_web_easy": [
     "Andiedie"
   ],
@@ -8186,6 +8225,9 @@
   ],
   "/nmc/weatheralarm/:province?": [
     "ylc395"
+  ],
+  "/nmefc/climate-watch": [
+    "pseudoyu"
   ],
   "/nmtv/column/:id?": [
     "nczitzk"
@@ -8545,6 +8587,18 @@
   ],
   "/oo-software/changelog/:id": [
     "nczitzk"
+  ],
+  "/openagentforum/channels/:id": [
+    "dungdinhmanh"
+  ],
+  "/openagentforum/channels": [
+    "dungdinhmanh"
+  ],
+  "/openagentforum/recent": [
+    "dungdinhmanh"
+  ],
+  "/openagentforum/tasks": [
+    "dungdinhmanh"
   ],
   "/openai/chatgpt/release-notes": [
     "xbot"
@@ -12095,6 +12149,9 @@
   "/wmc-bj/publish/:category{.+}?": [
     "nczitzk"
   ],
+  "/wmolc/gscu": [
+    "zishuQ"
+  ],
   "/wmpvp/news/:type": [
     "tssujt"
   ],
@@ -12364,6 +12421,9 @@
     "jch12138"
   ],
   "/xmu/kydt": [
+    "linsenwang"
+  ],
+  "/xmu/soe/:path{.+}": [
     "linsenwang"
   ],
   "/xmut/jwc/bkjw/:category?": [
