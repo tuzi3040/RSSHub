@@ -9026,6 +9026,9 @@
     "HenryQW",
     "y9c"
   ],
+  "/podchaser/podcasts/:id": [
+    "TonyRL"
+  ],
   "/podwise/explore": [
     "lyling"
   ],
@@ -9545,6 +9548,9 @@
     "TonyRL",
     "amakerlife"
   ],
+  "/replaio/podcasts/:id": [
+    "TonyRL"
+  ],
   "/rescuetime/release-notes/:os?": [
     "nczitzk"
   ],
@@ -9688,6 +9694,9 @@
   "/ryo.lu/journal/:lang?": [
     "TonyRL"
   ],
+  "/sagepub/current/:journal": [
+    "skymagician"
+  ],
   "/sakurazaka46/blog/:id?/:page?": [
     "victor21813",
     "nczitzk",
@@ -9764,6 +9773,9 @@
   ],
   "/sciencedirect/journal/:id": [
     "nczitzk"
+  ],
+  "/sciencedirect/publication/:issn": [
+    "skymagician"
   ],
   "/sciencenet/blog/:type?/:time?/:sort?": [
     "nczitzk"

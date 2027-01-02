@@ -18342,6 +18342,16 @@
         ],
         "target": "/sciencedirect/journal/:id"
       }
+    ],
+    "rss": [
+      {
+        "title": "Publication by ISSN",
+        "docs": "https://docs.rsshub.app/routes/sciencedirect",
+        "source": [
+          "/publication/science/:issn"
+        ],
+        "target": "/sciencedirect/publication/:issn"
+      }
     ]
   },
   "emi-nitta.net": {
@@ -48281,6 +48291,20 @@
       }
     ]
   },
+  "podchaser.com": {
+    "_name": "Podchaser",
+    "www": [
+      {
+        "title": "Podcast",
+        "docs": "https://docs.rsshub.app/routes/podchaser",
+        "source": [
+          "/podcasts/:id",
+          "/podcasts/:id/episodes/recent"
+        ],
+        "target": "/podchaser/podcasts/:id"
+      }
+    ]
+  },
   "podwise.ai": {
     "_name": "Podwise",
     ".": [
@@ -49807,6 +49831,20 @@
       }
     ]
   },
+  "replaio.com": {
+    "_name": "Replaio",
+    ".": [
+      {
+        "title": "Podcast",
+        "docs": "https://docs.rsshub.app/routes/replaio",
+        "source": [
+          "/podcasts/:id",
+          "/:lang/podcasts/:id"
+        ],
+        "target": "/replaio/podcasts/:id"
+      }
+    ]
+  },
   "researchgate.net": {
     "_name": "ResearchGate",
     ".": [
@@ -50155,6 +50193,19 @@
           "/"
         ],
         "target": "/ryo.lu/journal"
+      }
+    ]
+  },
+  "sagepub.com": {
+    "_name": "Sage Journals",
+    "journals": [
+      {
+        "title": "Current Issue",
+        "docs": "https://docs.rsshub.app/routes/sagepub",
+        "source": [
+          "/toc/:journal/current"
+        ],
+        "target": "/sagepub/current/:journal"
       }
     ]
   },
